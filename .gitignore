@@ -1,0 +1,18 @@
+# Python
+*.pyc
+__pycache__/
+fintech-venv/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment/config
+.env
