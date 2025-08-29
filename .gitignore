@@ -16,3 +16,7 @@ Thumbs.db
 
 # Environment/config
 .env
+
+# VS Code workspace files
+*.code-workspace
+.vscode/
